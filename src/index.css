@@ -1,0 +1,125 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700;800&family=Poppins:wght@400;500;600;700&display=swap');
+@import url('https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css');
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --background: oklch(1 0 0);
+  --foreground: #1A1A1A;
+  --card: oklch(1 0 0);
+  --card-foreground: #1A1A1A;
+  --popover: oklch(1 0 0);
+  --popover-foreground: #1A1A1A;
+  --primary: #C9A84C;
+  --primary-foreground: #FFFFFF;
+  --secondary: #F5E6C8;
+  --secondary-foreground: #2D1C0C;
+  --muted: #FAF8F5;
+  --muted-foreground: #6B7280;
+  --accent: #F5E6C8;
+  --accent-foreground: #C9A84C;
+  --destructive: #EF4444;
+  --destructive-foreground: #FFFFFF;
+  --border: #E5E7EB;
+  --input: #E5E7EB;
+  --ring: #C9A84C;
+  
+  --gold-primary: #C9A84C;
+  --gold-dark: #A8892E;
+  --gold-light: #F5E6C8;
+  --brown-deep: #2D1C0C;
+  --brown-overlay: rgba(45, 28, 12, 0.65);
+  --white-off: #FAF8F5;
+  --success: #10B981;
+  
+  --font-sans: 'Inter', sans-serif;
+  --font-serif: 'Playfair Display', serif;
+  --font-poppins: 'Poppins', sans-serif;
+  
+  --radius: 0.625rem;
+  --shadow-sm: 0 1px 3px 0px rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1);
+  --shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+}
+
+.dark {
+  --background: #1A1A1A;
+  --foreground: #FFFFFF;
+  --card: #2D1C0C;
+  --card-foreground: #FFFFFF;
+  --primary: #C9A84C;
+  --primary-foreground: #FFFFFF;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --font-sans: var(--font-sans);
+  --font-serif: var(--font-serif);
+  --font-poppins: var(--font-poppins);
+
+  --color-gold-primary: var(--gold-primary);
+  --color-gold-dark: var(--gold-dark);
+  --color-gold-light: var(--gold-light);
+  --color-brown-deep: var(--brown-deep);
+  --color-brown-overlay: var(--brown-overlay);
+  --color-white-off: var(--white-off);
+  --color-success-green: #10B981;
+  --color-danger-red: #EF4444;
+  --color-dark-text: #1A1A1A;
+  --color-gray-text: #6B7280;
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  --shadow-sm: var(--shadow-sm);
+  --shadow: var(--shadow);
+  --shadow-md: var(--shadow-md);
+  --shadow-lg: var(--shadow-lg);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+}
+
+@layer utilities {
+  .bg-overlay {
+    background-color: rgba(45, 28, 12, 0.65);
+  }
+  .text-gold {
+    color: #C9A84C;
+  }
+  .bg-gold {
+    background-color: #C9A84C;
+  }
+}
+
+.playfair { font-family: 'Playfair Display', serif; }
+.poppins { font-family: 'Poppins', sans-serif; }
+.inter { font-family: 'Inter', sans-serif; }
